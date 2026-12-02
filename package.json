@@ -1,7 +1,7 @@
 {
   "name": "signal-foundry",
   "version": "0.1.0",
-  "description": "PDF-first stock screener and research packet generator — automate screening with MCP-ready data tools in measured market workloads.",
+  "description": "Python stock screener that ranks fundamentals the same way every run and writes a PDF research packet per pick, each claim tied to a sourced, dated evidence item. CLI plus an MCP server.",
   "license": "MIT",
   "homepage": "https://github.com/ianlyoo/signal-foundry",
   "repository": {

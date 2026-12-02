@@ -7,7 +7,7 @@
 [![Release: v0.1.0](https://img.shields.io/badge/Release-v0.1.0-blue.svg)](https://github.com/ianlyoo/signal-foundry/releases/tag/v0.1.0)
 [![Pages](https://img.shields.io/badge/Pages-live-brightgreen.svg)](https://ianlyoo.github.io/signal-foundry/)
 
-PDF-first stock screener and research packet generator — automate screening with MCP-ready data tools in measured market workloads.
+Python stock screener that ranks fundamentals the same way every run and writes a PDF research packet per pick, each claim tied to a sourced, dated evidence item. CLI plus an MCP server.
 
 > PDF 우선 주식 스크리너와 리서치 패킷 생성기입니다. 테이블 기반 retrieval과 결정론적 스크리닝, 근거 패킷과 MCP 데이터 도구를 제공합니다.
 

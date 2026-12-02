@@ -7,7 +7,7 @@
 [![Release: v0.1.0](https://img.shields.io/badge/Release-v0.1.0-blue.svg)](https://github.com/ianlyoo/signal-foundry/releases/tag/v0.1.0)
 [![Pages](https://img.shields.io/badge/Pages-live-brightgreen.svg)](https://ianlyoo.github.io/signal-foundry/)
 
-PDF-first stock screener and research packet generator — automate screening with MCP-ready data tools in measured market workloads.
+Python stock screener that ranks fundamentals the same way every run and writes a PDF research packet per pick, each claim tied to a sourced, dated evidence item. CLI plus an MCP server.
 
 > Companion repos: screening here, offline evaluation at [llm-eval-pipeline](https://github.com/ianlyoo/llm-eval-pipeline) and online RAG ops at [rag-ops-console](https://github.com/ianlyoo/rag-ops-console).
 
